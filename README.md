@@ -50,4 +50,4 @@ Leviathan is under active development. Documented areas may still be internal, p
 Leviathan is an independent third-party project and is not affiliated with, sponsored by, endorsed by or operated by Microsoft, Mojang Studios, Xbox or Minecraft.
 
 GitHub: https://github.com/Lapinite  
-Discord: https://discord.gg/f75VJjPea
+Discord: https://discord.gg/jNsYzyCDxt
